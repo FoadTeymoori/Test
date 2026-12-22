@@ -332,6 +332,3 @@ flowchart TD
 ```
 
 
-<img src="assets/footer.svg" width="100%" alt="connection stable - see you in the wired" />
-
-</div>
